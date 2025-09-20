@@ -29,3 +29,62 @@ import numpy as np
 
 radii=np.array([1,2,3])
 print(np.pi*radii**2)
+import numpy as np
+
+scores=np.array([56,67,78,89,100])
+scores=scores[scores<=60]
+print(scores)
+
+import numpy as np
+
+scores=np.array([56,67,78,89,100])
+scores=scores[scores<=60]
+print(scores)
+
+import numpy as np
+
+scores=np.array([56,67,78,89,100])
+
+scores[scores>59]=0
+print(scores)
+
+import numpy as np
+
+score=np.array([56,67,78,89,100])
+score=[score==100]
+print(score)
+
+import numpy as np
+
+score=np.array([56,67,78,89,100])
+score=[score>=60]
+print(score)
+
+import numpy as np
+
+array1=np.array([[1,2,3,4,5,6,7,8,9,10]])
+array2=np.array([[1],[2],[3],[4],[5],[6],[7],[8],[9],[10]])
+print(array1*array2)
+print(array1.shape)
+
+import numpy as np
+
+score=np.array([56,67,78,89,100])
+score=[score>=60]
+print(score)
+
+import numpy as np
+
+array=np.array([[1,2,3,4,5]
+                ,[6,7,8,9,10]])
+
+print(np.sum(array))
+print(np.sum(array,axis=0))
+print(np.sum(array,axis=1))
+print(np.mean(array))
+print(np.max(array))
+print(np.min(array))
+print(np.std(array))
+print(np.argmin(array))
+print(np.argmax(array))
+print(np.var(array))
