@@ -104,3 +104,22 @@ import numpy as np
 ages =np.array([23,15,117,19,23,24,25,67])
 adults = np.where(ages>=18 , ages , 0)
 print(adults)
+import numpy as np
+
+rng = np.random.default_rng() # You can use seed=1 for the same result
+print(rng.integers(low=1, high=101, size=(3, 2)))
+
+# Corrected uniform distribution call
+print(rng.uniform(low=1, high=11, size=3))
+
+# Corrected shuffling example
+array = np.array([1, 2, 3, 4, 5])
+rng.shuffle(array)
+print(array)
+
+import numpy as np
+
+rng = np.random.default_rng()
+fruits = np.array(['apple', 'banana', 'coconut']) # Corrected array creation
+fruits = rng.choice(fruits, size=(3, 2))
+print(fruits)
